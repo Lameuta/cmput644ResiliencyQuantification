@@ -140,12 +140,13 @@ def report(name, fn, arrays):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=500)
+    ap.add_argument("--in_csv", default=MIN_EPS_CSV)
     ap.add_argument("--out", default=OUT_CSV)
     args = ap.parse_args()
 
-    with open(MIN_EPS_CSV) as f:
+    with open(args.in_csv) as f:
         prior_rows = {r["path"]: r for r in csv.DictReader(f) if r["censored"] == "0"}
-    print(f"{len(prior_rows)} uncensored logos available from {MIN_EPS_CSV}")
+    print(f"{len(prior_rows)} uncensored logos available from {args.in_csv}")
 
     fields = ["path", "brand", "min_eps", "eps_linear_multi", "clean_sim", "grad_full_prev",
           "l1_vis", "l1_ocr", "l1_full", "l2_vis", "l2_ocr", "cos_vis_ocr", "resid",
