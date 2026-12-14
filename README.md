@@ -51,7 +51,7 @@ pixi run python branch_decomposition.py --in min_eps_results_v5.csv
 
 Run to obtain frequency results, (for convenience, you can use the results from the files mentioned below):
 ```bash
-pixi run python freq_analyse.py --out sample freq_results.csv
+pixi run python freq_analyse.py --out sample_freq_results.csv
 ```
 
 Run to fine-tune the OCR-Siamese model, (for convenience, you can use the results from the files mentioned below):
