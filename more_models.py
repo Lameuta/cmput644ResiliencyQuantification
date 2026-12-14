@@ -1,5 +1,5 @@
 """
-python more_models.py --models vit dino --n 100
+python more_models.py
 """
 import argparse
 import csv
@@ -126,7 +126,7 @@ FIELDS = ["path", "brand", "clean_sim", "margin", "eps_linear",
 
 
 def run(name, args, paths, brands):
-    out = f"min_eps_{name}.csv"
+    out = args.out_csv
     embed = load_model(name)
     bank_all = embed_all(paths, embed)  # (N, D), normalized
     print(f"[{name}] embedded {len(paths)} reference logos, dim={bank_all.shape[1]}")
@@ -226,6 +226,7 @@ if __name__ == "__main__":
     ap.add_argument("--thr_quantile", type=float, default=0.9999,
                     help="quantile of different-brand similarities used as threshold")
     ap.add_argument("--n_boot", type=int, default=2000)
+    ap.add_argument("--out_csv", default="min_eps_vit.csv")
     ap.add_argument("--analyze_only", action="store_true", help="skip attacks, reuse existing CSVs")
     args = ap.parse_args()
     print("device:", device)
@@ -235,5 +236,5 @@ if __name__ == "__main__":
     brands = [os.path.basename(os.path.dirname(p)) for p in paths]
 
     for name in args.models:
-        csv_path = f"min_eps_{name}.csv" if args.analyze_only else run(name, args, paths, brands)
+        csv_path = args.in_csv if args.analyze_only else run(name, args, paths, brands)
         
