@@ -12,9 +12,9 @@ Example:
 docker run -it --gpus all -v "C:\Users\giaso\cmput644-logo-resiliency-quantification:/app" -v /app/.pixi cmput644 bash
 ```
 
-Install the set up for pixi:
+Make sure we have access to GPU:
 ```bash
-pixi install ./scripts/setup.bat 
+pixi run pip install --force-reinstall torch torchvision --index-url https://download.pytorch.org/whl/cu124 
 ```
 Download the models:
 
