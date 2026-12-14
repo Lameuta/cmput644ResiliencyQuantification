@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y \
     python3-pip \
     python3-venv \
     wget \
+    git\
     curl \
     unzip \
     libgl1-mesa-glx \
