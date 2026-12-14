@@ -1,0 +1,101 @@
+path,brand,clean_sim,margin,eps_linear,eps_linear_multi,grad_l1,min_eps,censored
+models/expand_targetlist/Bouygues Telecom/1.png,Bouygues Telecom,0.9646,0.0045,0.000173,0.000173,26.210566,0.000277,0
+models/expand_targetlist/MyEtherWallet/7.png,MyEtherWallet,0.9831,0.0230,0.002213,0.002213,10.395651,0.001682,0
+models/expand_targetlist/Amazon/26.png,Amazon,0.9793,0.0192,0.000907,0.000907,21.145870,0.000987,0
+models/expand_targetlist/cathay_bank/images-1.jpeg,cathay_bank,0.9662,0.0062,0.000396,0.000396,15.528618,0.000585,0
+models/expand_targetlist/zoominfo/images-2.png,zoominfo,0.9905,0.0304,0.005048,0.005048,6.015689,0.002304,0
+models/expand_targetlist/GMX Mail/images-5.png,GMX Mail,0.9747,0.0146,0.000830,0.000830,17.635775,0.001134,0
+models/expand_targetlist/eharmony/images-6.png,eharmony,0.9606,0.0005,0.000022,0.000022,23.434603,0.000034,0
+models/expand_targetlist/Raiffeisen Bank S.A/images.jpeg,Raiffeisen Bank S.A,0.9708,0.0108,0.000440,0.000440,24.419466,0.000440,0
+models/expand_targetlist/Yahoo!/13.png,Yahoo!,0.9754,0.0153,0.000556,0.000556,27.593185,0.000462,0
+models/expand_targetlist/CaixaBank/8.png,CaixaBank,0.9925,0.0324,0.004741,0.004741,6.833784,0.002106,0
+models/expand_targetlist/nordea/images-1.jpeg,nordea,0.9858,0.0257,0.001693,0.001693,15.163567,0.001474,0
+models/expand_targetlist/Meridian Credit Union/9.png,Meridian Credit Union,0.9949,0.0348,0.004132,0.004132,8.428782,0.001535,0
+models/expand_targetlist/Cembra Money Bank AG/1.png,Cembra Money Bank AG,0.9947,0.0346,0.002319,0.002319,14.911450,0.001029,0
+models/expand_targetlist/Dropbox/images-3.png,Dropbox,0.9681,0.0080,0.000480,0.000480,16.663284,0.000720,0
+models/expand_targetlist/Desjardins/4.png,Desjardins,0.9678,0.0077,0.000284,0.000284,27.141117,0.000375,0
+models/expand_targetlist/U.S. Bank/6.png,U.S. Bank,0.9691,0.0090,0.000462,0.000462,19.525648,0.000642,0
+models/expand_targetlist/cryptobridge/Unknown-1.jpeg,cryptobridge,0.9696,0.0095,0.000261,0.000261,36.453110,0.000264,0
+models/expand_targetlist/Universo Online/7.png,Universo Online,0.9666,0.0065,0.000361,0.000361,18.095266,0.000854,0
+models/expand_targetlist/National Bank of Canada/16.png,National Bank of Canada,0.9637,0.0036,0.000193,0.000193,18.860561,0.000338,0
+models/expand_targetlist/walmart/images-3.png,walmart,0.9793,0.0192,0.000982,0.000982,19.590208,0.001242,0
+models/expand_targetlist/Spectrum/12.png,Spectrum,0.9664,0.0063,0.000481,0.000481,13.051985,0.000764,0
+models/expand_targetlist/SF Express Co/6.png,SF Express Co,0.9669,0.0068,0.000586,0.000586,11.594810,0.000701,0
+models/expand_targetlist/Caixa Economica Federal/15.png,Caixa Economica Federal,0.9818,0.0217,0.000969,0.000969,22.366581,0.001076,0
+models/expand_targetlist/summit_bank/images-2.png,summit_bank,0.9744,0.0143,0.000845,0.000845,16.964304,0.000807,0
+models/expand_targetlist/eBay/24.png,eBay,0.9625,0.0024,0.000105,0.000105,22.882767,0.000178,0
+models/expand_targetlist/walmart/images.jpeg,walmart,0.9670,0.0069,0.000347,0.000347,19.839933,0.000532,0
+models/expand_targetlist/AT&T/19.png,AT&T,0.9885,0.0284,0.001849,0.001849,15.378403,0.000971,0
+models/expand_targetlist/SunTrust Bank/4.png,SunTrust Bank,0.9629,0.0028,0.000152,0.000152,18.518354,0.000211,0
+models/expand_targetlist/MWeb/1.png,MWeb,0.9888,0.0287,0.003422,0.003422,8.386439,0.002142,0
+models/expand_targetlist/Apple/22.png,Apple,0.9782,0.0181,0.001010,0.001010,17.884302,0.001296,0
+models/expand_targetlist/shoptet/images-5.png,shoptet,0.9694,0.0093,0.000385,0.000385,24.186703,0.001379,0
+models/expand_targetlist/Huntington Bank/9.png,Huntington Bank,0.9644,0.0043,0.000171,0.000171,25.142166,0.000277,0
+models/expand_targetlist/Neteller/17.png,Neteller,0.9706,0.0105,0.000390,0.000390,26.944736,0.000311,0
+models/expand_targetlist/Amazon/15.png,Amazon,0.9907,0.0306,0.006332,0.006332,4.826135,0.001650,0
+models/expand_targetlist/cogeco/images.png,cogeco,0.9867,0.0267,0.003744,0.003744,7.117769,0.001611,0
+models/expand_targetlist/Office365/2.png,Office365,0.9699,0.0098,0.000553,0.000553,17.693892,0.000572,0
+models/expand_targetlist/taxact/images.png,taxact,0.9845,0.0244,0.002241,0.002241,10.882635,0.001526,0
+models/expand_targetlist/Nationwide Building Society/12.png,Nationwide Building Society,0.9834,0.0233,0.002821,0.002821,8.259480,0.002025,0
+models/expand_targetlist/Raiffeisen Bank S.A/images-3.png,Raiffeisen Bank S.A,0.9708,0.0108,0.000488,0.000488,22.034498,0.000935,0
+models/expand_targetlist/Uber/0.png,Uber,0.9768,0.0167,0.001501,0.001501,11.122304,0.001582,0
+models/expand_targetlist/DHL/3.png,DHL,0.9671,0.0070,0.000685,0.000685,10.288900,0.000732,0
+models/expand_targetlist/Neteller/14.png,Neteller,0.9706,0.0105,0.000641,0.000641,16.402653,0.000452,0
+models/expand_targetlist/Nationwide Building Society/0.png,Nationwide Building Society,0.9687,0.0086,0.000938,0.000938,9.142526,0.000829,0
+models/expand_targetlist/Citrix ShareFile/1.png,Citrix ShareFile,0.9830,0.0229,0.001116,0.001116,20.528902,0.000794,0
+models/expand_targetlist/Westpac Institutional Banking/1.png,Westpac Institutional Banking,0.9907,0.0306,0.001897,0.001897,16.154432,0.000839,0
+models/expand_targetlist/NetEase/4.png,NetEase,0.9691,0.0090,0.000495,0.000495,18.174944,0.000662,0
+models/expand_targetlist/Bank of Montreal/9.png,Bank of Montreal,0.9650,0.0049,0.000342,0.000342,14.314701,0.000349,0
+models/expand_targetlist/Huntington Bank/2.png,Huntington Bank,0.9644,0.0043,0.000173,0.000173,24.846003,0.000260,0
+models/expand_targetlist/summit_bank/images.png,summit_bank,0.9744,0.0143,0.001504,0.001504,9.527961,0.001634,0
+models/expand_targetlist/Banco do Brasil S.A/15.png,Banco do Brasil S.A,0.9717,0.0116,0.001296,0.001296,8.968111,0.001325,0
+models/expand_targetlist/TD Bank Group/2.png,TD Bank Group,0.9862,0.0261,0.002636,0.003520,9.917830,0.001578,0
+models/expand_targetlist/cetelem/images-6.jpeg,cetelem,0.9945,0.0344,0.000942,0.000942,36.491222,0.000514,0
+models/expand_targetlist/Bank of Scotland/12.png,Bank of Scotland,0.9759,0.0158,0.000675,0.000675,23.405340,0.000698,0
+models/expand_targetlist/Banca Sella/15.png,Banca Sella,0.9734,0.0134,0.000874,0.000874,15.285929,0.000978,0
+models/expand_targetlist/Banca Sella/13.png,Banca Sella,0.9735,0.0134,0.000715,0.000715,18.750505,0.001349,0
+models/expand_targetlist/ADP/6.png,ADP,0.9763,0.0162,0.001162,0.001162,13.944435,0.001297,0
+models/expand_targetlist/Banca Sella/8.png,Banca Sella,0.9734,0.0134,0.001156,0.001156,11.550129,0.001123,0
+models/expand_targetlist/netsons/images-5.png,netsons,0.9810,0.0209,0.001548,0.001548,13.486112,0.002291,0
+models/expand_targetlist/grupo_bancolombia/Unknown-2.jpeg,grupo_bancolombia,0.9738,0.0137,0.000756,0.000756,18.147110,0.000744,0
+models/expand_targetlist/Maersk/2.png,Maersk,0.9618,0.0017,0.000130,0.000130,13.280486,0.000198,0
+models/expand_targetlist/knab/images-1.png,knab,0.9916,0.0315,0.001266,0.001266,24.904322,0.000758,0
+models/expand_targetlist/EE Limited/320x0w.jpg,EE Limited,0.9841,0.0240,0.004212,0.004212,5.701345,0.001045,0
+models/expand_targetlist/Westpac Institutional Banking/2.png,Westpac Institutional Banking,0.9907,0.0306,0.003333,0.003333,9.192821,0.002059,0
+models/expand_targetlist/Spotify/4.png,Spotify,0.9644,0.0043,0.000146,0.000146,29.274414,0.000142,0
+models/expand_targetlist/Dropbox/15.png,Dropbox,0.9700,0.0099,0.000665,0.000665,14.889586,0.000906,0
+models/expand_targetlist/Bank of America/20.png,Bank of America,0.9887,0.0286,0.002388,0.002388,11.956900,0.001601,0
+models/expand_targetlist/Government of Canada/7.png,Government of Canada,0.9937,0.0336,0.003670,0.003670,9.147099,0.001724,0
+models/expand_targetlist/TradeKey/1.png,TradeKey,0.9698,0.0097,0.000338,0.000338,28.768965,0.000354,0
+models/expand_targetlist/Trade Me NZ/15.png,Trade Me NZ,0.9647,0.0046,0.000264,0.000264,17.536341,0.000433,0
+models/expand_targetlist/TalkTalk Communications/10.png,TalkTalk Communications,0.9708,0.0107,0.000809,0.000809,13.245804,0.001050,0
+models/expand_targetlist/SF Express Co/9.png,SF Express Co,0.9669,0.0068,0.000354,0.000354,19.194763,0.000435,0
+models/expand_targetlist/Credit Agricole S.A/17.png,Credit Agricole S.A,0.9718,0.0117,0.000713,0.000713,16.407358,0.000911,0
+models/expand_targetlist/Visa International Service Association/9.png,Visa International Service Association,0.9915,0.0314,0.003188,0.003188,9.853151,0.001398,0
+models/expand_targetlist/Telstra Corporation Limited/7.png,Telstra Corporation Limited,0.9700,0.0099,0.000241,0.000241,40.924545,0.000350,0
+models/expand_targetlist/Banco de Cordoba/images-3.png,Banco de Cordoba,0.9821,0.0220,0.001980,0.001980,11.126715,0.001628,0
+models/expand_targetlist/cogeco/images-9.png,cogeco,0.9667,0.0066,0.000493,0.000493,13.428298,0.000761,0
+models/expand_targetlist/Caixa Economica Federal/8.png,Caixa Economica Federal,0.9655,0.0054,0.000425,0.000425,12.710439,0.000493,0
+models/expand_targetlist/sharp/images-2.png,sharp,0.9941,0.0340,0.004971,0.004971,6.846136,0.001757,0
+models/expand_targetlist/Alibaba/16.png,Alibaba,0.9750,0.0149,0.000792,0.000792,18.834997,0.001078,0
+models/expand_targetlist/ms_skype/kiev-ukraine-march-08-2015-260nw-262766915.jpg,ms_skype,0.9614,0.0014,0.000029,0.000029,46.163532,0.000047,0
+models/expand_targetlist/LinkedIn Corporation/13.png,LinkedIn Corporation,0.9860,0.0259,0.002407,0.002407,10.775295,0.001630,0
+models/expand_targetlist/Bank of America/23.png,Bank of America,0.9740,0.0139,0.000801,0.000801,17.393532,0.000970,0
+models/expand_targetlist/TalkTalk Communications/5.png,TalkTalk Communications,0.9776,0.0175,0.001059,0.001090,16.511641,0.001512,0
+models/expand_targetlist/Maersk/3.png,Maersk,0.9618,0.0017,0.000162,0.000162,10.634702,0.000252,0
+models/expand_targetlist/PayPal/2.png,PayPal,0.9636,0.0035,0.000109,0.000109,32.334492,0.000177,0
+models/expand_targetlist/Scotiabank/14.png,Scotiabank,0.9723,0.0122,0.000745,0.000745,16.403021,0.001056,0
+models/expand_targetlist/Stripe/Screenshot 2021-01-02 at 12.50.06 PM.png,Stripe,0.9607,0.0006,0.000021,0.000021,30.504593,0.000040,0
+models/expand_targetlist/etrade/images-15.png,etrade,0.9667,0.0066,0.000219,0.000219,30.093544,0.000339,0
+models/expand_targetlist/docmagic/images-4.png,docmagic,0.9807,0.0206,0.000877,0.000877,23.539974,0.000970,0
+models/expand_targetlist/Equa bank/4.png,Equa bank,0.9682,0.0081,0.000495,0.000495,16.389917,0.000712,0
+"models/expand_targetlist/Twitter, Inc/images-2.png","Twitter, Inc",0.9734,0.0133,0.000289,0.000289,45.923500,0.000308,0
+models/expand_targetlist/Yandex/images.png,Yandex,0.9657,0.0057,0.000266,0.000266,21.263527,0.000468,0
+models/expand_targetlist/Spark New Zealand/14.png,Spark New Zealand,0.9634,0.0033,0.000205,0.000205,16.125771,0.000337,0
+models/expand_targetlist/Commonwealth Bank of Australia/images-4.png,Commonwealth Bank of Australia,0.9892,0.0291,0.003199,0.003199,9.112049,0.002106,0
+models/expand_targetlist/capital_one/images.png,capital_one,0.9904,0.0303,0.003901,0.003901,7.763731,0.001498,0
+models/expand_targetlist/Grupo Santander/14.png,Grupo Santander,0.9763,0.0162,0.001187,0.001187,13.674209,0.002025,0
+models/expand_targetlist/TSB Bank Plc/0.jpeg,TSB Bank Plc,0.9613,0.0012,0.000046,0.000046,25.128580,0.000068,0
+models/expand_targetlist/Discover/2.png,Discover,0.9697,0.0096,0.000809,0.000809,11.843938,0.000931,0
+models/expand_targetlist/cogeco/images-8.png,cogeco,0.9866,0.0265,0.002255,0.002255,11.747815,0.000552,0
+models/expand_targetlist/Banco de Cordoba/images.png,Banco de Cordoba,0.9694,0.0093,0.000195,0.000195,47.570702,0.000336,0

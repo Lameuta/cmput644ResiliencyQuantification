@@ -1,0 +1,101 @@
+path,brand,clean_after,eps_lin_before,eps_lin_after,min_eps_before,min_eps_after,censored_after
+models/expand_targetlist/BB&T Corporation/5.png,BB&T Corporation,0.9688,0.009809,0.023338,0.009804,0.017647,0
+models/expand_targetlist/Steam/12.png,Steam,0.975,0.031689,0.078672,0.017974,0.04,0
+models/expand_targetlist/Steam/14.png,Steam,0.8999,0.000043,0.006858,0.000069,0.01098,0
+models/expand_targetlist/azul/azul-linhas-aereas-logo-5688FF464B-seeklogo.com.png,azul,0.9614,0.016694,0.033197,0.00902,0.018791,0
+models/expand_targetlist/Match/12.png,Match,0.958,0.015306,0.042563,0.017157,0.062745,0
+models/expand_targetlist/EMS/images-4.png,EMS,0.9862,0.033761,0.088898,0.025098,0.054902,0
+models/expand_targetlist/Banco de Cordoba/images-5.png,Banco de Cordoba,0.9611,0.00798,0.069538,0.01232,0.056863,0
+models/expand_targetlist/UniCredit Bank Aktiengesellschaft/5.png,UniCredit Bank Aktiengesellschaft,0.92,0.002454,0.016485,0.002647,0.013235,0
+models/expand_targetlist/Deutsche Telekom/9.png,Deutsche Telekom,0.9439,0.000541,0.01477,0.001177,0.020392,0
+models/expand_targetlist/Dropbox/14.png,Dropbox,0.9489,0.002124,0.02122,0.002614,0.015098,0
+models/expand_targetlist/htb/images.jpeg,htb,0.9546,0.019737,0.054729,0.008922,0.029477,0
+models/expand_targetlist/Etisalat/5.png,Etisalat,0.9886,0.020214,0.061195,0.019608,0.039216,0
+models/expand_targetlist/Digital Federal Credit Union/5.png,Digital Federal Credit Union,0.9222,0.000942,0.007373,0.00115,0.00817,0
+models/expand_targetlist/Outlook/0.png,Outlook,0.9938,0.007096,0.054221,0.004575,0.022288,0
+models/expand_targetlist/IRS/11.png,IRS,0.9451,0.008049,0.022748,0.010425,0.022941,0
+models/expand_targetlist/Bank of New Zealand/0.png,Bank of New Zealand,0.9893,0.037648,0.110995,0.020425,0.047059,0
+models/expand_targetlist/BB&T Corporation/9.png,BB&T Corporation,0.9715,0.005482,0.067496,0.014445,0.046765,0
+models/expand_targetlist/mbank/images.png,mbank,0.9857,0.028348,0.103596,0.021961,0.046569,0
+models/expand_targetlist/Match/13.png,Match,0.9579,0.015313,0.032584,0.016471,0.033856,0
+models/expand_targetlist/Caixa Economica Federal/9.png,Caixa Economica Federal,0.9951,0.081955,0.158449,0.030196,0.056863,0
+models/expand_targetlist/Deutsche Telekom/29.png,Deutsche Telekom,0.9315,0.005337,0.019624,0.006177,0.019608,0
+models/expand_targetlist/Match/11.png,Match,0.9945,0.041786,0.220806,0.016471,0.042843,0
+models/expand_targetlist/IRS/13.png,IRS,0.9702,0.01541,0.05379,0.009346,0.02549,0
+models/expand_targetlist/Etisalat/16.png,Etisalat,0.9148,0.000875,0.013788,0.001046,0.013726,0
+models/expand_targetlist/Banco de Cordoba/images-1.png,Banco de Cordoba,0.9836,0.017419,0.087077,0.010556,0.033726,0
+models/expand_targetlist/Caixa Economica Federal/8.png,Caixa Economica Federal,0.9951,0.058748,0.15767,0.020131,0.058824,0
+models/expand_targetlist/Deutsche Telekom/3.png,Deutsche Telekom,0.9931,0.017369,0.058239,0.01634,0.041569,0
+models/expand_targetlist/Cairo Amman Bank/0.png,Cairo Amman Bank,0.988,0.014007,0.076341,0.011373,0.045033,0
+models/expand_targetlist/Bet365/30.png,Bet365,0.9756,0.004938,0.033145,0.004804,0.015523,0
+models/expand_targetlist/Instagram/Screenshot 2021-01-02 at 12.25.34 PM.png,Instagram,0.9702,0.005923,0.03706,0.006863,0.02951,0
+models/expand_targetlist/Cairo Amman Bank/6.png,Cairo Amman Bank,0.9772,0.01319,0.049534,0.015556,0.036177,0
+models/expand_targetlist/ING/17.png,ING,0.9868,0.022616,0.107614,0.023791,0.052941,0
+models/expand_targetlist/EMS/Unknown.png,EMS,0.9605,0.010554,0.03674,0.011471,0.035294,0
+models/expand_targetlist/Stripe/Screenshot 2021-01-02 at 12.49.32 PM.png,Stripe,0.9931,0.030202,0.169157,0.015784,0.04902,0
+models/expand_targetlist/Dropbox/13.png,Dropbox,0.9776,0.015614,0.091947,0.019216,0.062745,0
+models/expand_targetlist/BB&T Corporation/7.png,BB&T Corporation,0.9265,0.009184,0.027013,0.015686,0.050229,0
+models/expand_targetlist/Orange/9.png,Orange,0.9927,0.026737,0.085734,0.014902,0.030588,0
+models/expand_targetlist/Caixa Economica Federal/14.png,Caixa Economica Federal,0.9685,0.024257,0.06222,0.022059,0.043922,0
+models/expand_targetlist/Steam/5.png,Steam,0.975,0.024452,0.083101,0.021177,0.058824,0
+models/expand_targetlist/Match/16.png,Match,0.947,0.003379,0.028599,0.004314,0.022876,0
+models/expand_targetlist/EMS/images-6.png,EMS,0.9875,0.017739,0.082071,0.016144,0.047582,0
+models/expand_targetlist/SMBC/images.png,SMBC,0.978,0.022414,0.069277,0.013333,0.040588,0
+models/expand_targetlist/Caixa Economica Federal/3.png,Caixa Economica Federal,0.9747,0.020971,0.067114,0.018039,0.041569,0
+models/expand_targetlist/Rakuten/images-2.png,Rakuten,0.9765,0.04519,0.116226,0.031765,,1
+models/expand_targetlist/Kiwibank Limited/4.png,Kiwibank Limited,0.9915,0.044246,0.117936,0.019216,0.044935,0
+models/expand_targetlist/Commonwealth Bank of Australia/images-6.png,Commonwealth Bank of Australia,0.918,0.000759,0.014974,0.00136,0.018039,0
+models/expand_targetlist/BH Telecom/0.png,BH Telecom,0.972,0.008867,0.04858,0.010196,0.030065,0
+models/expand_targetlist/SMBC/images-1.png,SMBC,0.978,0.018695,0.061233,0.018954,0.042484,0
+models/expand_targetlist/Absa Group/16.png,Absa Group,0.9636,0.016265,0.055802,0.018039,0.052941,0
+models/expand_targetlist/Caixa Economica Federal/6.png,Caixa Economica Federal,0.9809,0.015953,0.077299,0.013072,0.030817,0
+models/expand_targetlist/SunTrust Bank/6.png,SunTrust Bank,0.9466,0.004898,0.02774,0.00915,0.029118,0
+models/expand_targetlist/Scotiabank/17.png,Scotiabank,0.9753,0.009245,0.059644,0.013235,0.058824,0
+models/expand_targetlist/CaixaBank/16.png,CaixaBank,0.8946,0.000729,0.002844,0.001028,0.00719,0
+models/expand_targetlist/Naver/0.png,Naver,0.983,0.002332,0.031403,0.002745,0.015033,0
+models/expand_targetlist/Instagram/2.png,Instagram,0.9582,0.003288,0.033401,0.006078,0.051177,0
+models/expand_targetlist/ocn/images-1.jpeg,ocn,0.986,0.025377,0.060237,0.015686,0.030196,0
+models/expand_targetlist/gov_uk/images.jpeg,gov_uk,0.9873,0.023084,0.123256,0.020392,0.052941,0
+models/expand_targetlist/Dropbox/19.png,Dropbox,0.9781,0.029059,0.058115,0.017843,0.04085,0
+models/expand_targetlist/azul/images-1.png,azul,0.9742,0.025282,0.058915,0.019608,0.039216,0
+models/expand_targetlist/Absa Group/5.png,Absa Group,0.9326,0.004219,0.025824,0.007941,0.033529,0
+models/expand_targetlist/Etisalat/2.png,Etisalat,0.9585,0.003074,0.048332,0.00732,,1
+models/expand_targetlist/Singtel Optus/4.png,Singtel Optus,0.9509,0.005822,0.030195,0.007353,0.030229,0
+models/expand_targetlist/Instagram/1.png,Instagram,0.9702,0.009159,0.044606,0.009608,0.033072,0
+models/expand_targetlist/BB&T Corporation/3.png,BB&T Corporation,0.9691,0.01357,0.030107,0.011503,0.030065,0
+models/expand_targetlist/Bet365/12.jpeg,Bet365,0.9409,0.002368,0.022575,0.002157,0.02085,0
+models/expand_targetlist/CaixaBank/13.png,CaixaBank,0.948,0.009374,0.037361,0.007843,0.02634,0
+models/expand_targetlist/ING/14.png,ING,0.9972,0.052641,0.180192,0.030882,,1
+models/expand_targetlist/Deutsche Telekom/6.png,Deutsche Telekom,0.9426,0.000332,0.019765,0.000819,0.029118,0
+models/expand_targetlist/Naver/7.png,Naver,0.9852,0.02758,0.0538,0.016993,0.034314,0
+models/expand_targetlist/htb/images-1.jpeg,htb,0.9644,0.003941,0.021565,0.003758,0.015,0
+models/expand_targetlist/Deutsche Telekom/7.png,Deutsche Telekom,0.9784,0.003108,0.028316,0.003758,0.016536,0
+models/expand_targetlist/Caixa Economica Federal/15.png,Caixa Economica Federal,0.9955,0.066438,0.140777,0.02549,0.058824,0
+models/expand_targetlist/ING/6.png,ING,0.9868,0.020727,0.100599,0.018301,,1
+models/expand_targetlist/SMBC/images-1.jpeg,SMBC,0.9725,0.012891,0.047514,0.007909,0.028595,0
+models/expand_targetlist/EMS/images-1.jpeg,EMS,0.9874,0.026053,0.079277,0.016536,0.038105,0
+models/expand_targetlist/Orange/10.png,Orange,0.9927,0.027045,0.102059,0.017288,0.04902,0
+models/expand_targetlist/BB&T Corporation/2.png,BB&T Corporation,0.9378,0.00207,0.031115,0.003222,0.029739,0
+models/expand_targetlist/Rakuten/images-1.png,Rakuten,0.9912,0.035703,0.196394,0.028235,,1
+models/expand_targetlist/ATB Financial/5.png,ATB Financial,0.9857,0.019519,0.128995,0.021242,,1
+models/expand_targetlist/SMBC/images.jpeg,SMBC,0.9425,0.004395,0.025109,0.008497,0.030882,0
+models/expand_targetlist/ING/22.png,ING,0.9294,0.003453,0.025581,0.004575,0.022059,0
+models/expand_targetlist/UniCredit Bank Aktiengesellschaft/10.png,UniCredit Bank Aktiengesellschaft,0.9262,0.00059,0.024654,0.000794,0.024706,0
+models/expand_targetlist/Cairo Amman Bank/3.png,Cairo Amman Bank,0.9291,0.004715,0.012086,0.004047,0.011895,0
+models/expand_targetlist/Instagram/8.png,Instagram,0.9619,0.002891,0.019468,0.002549,0.015686,0
+models/expand_targetlist/EMS/Unknown-1.jpeg,EMS,0.9458,0.003346,0.019061,0.003922,0.026144,0
+models/expand_targetlist/Navy Federal Credit Union/1.png,Navy Federal Credit Union,0.9843,0.02325,0.096435,0.015523,0.044935,0
+models/expand_targetlist/ATB Financial/15.png,ATB Financial,0.9794,0.002382,0.030936,0.00719,0.027451,0
+models/expand_targetlist/Uber/15.png,Uber,0.9668,0.035174,0.07128,0.039085,,1
+models/expand_targetlist/Steam/0.png,Steam,0.9664,0.019446,0.057241,0.019412,0.052941,0
+models/expand_targetlist/azul/images-3.jpeg,azul,0.9633,0.006777,0.034191,0.00549,0.017255,0
+models/expand_targetlist/SMBC/images-2.png,SMBC,0.9766,0.022657,0.095023,0.023791,0.052941,0
+models/expand_targetlist/CaixaBank/11.png,CaixaBank,0.9629,0.007154,0.037611,0.008824,0.02451,0
+models/expand_targetlist/Bet365/3.png,Bet365,0.9463,0.001811,0.024429,0.002428,0.020425,0
+models/expand_targetlist/TPG Telecom/4.png,TPG Telecom,0.9377,0.005129,0.023146,0.006797,0.026471,0
+models/expand_targetlist/gov_uk/images-1.png,gov_uk,0.9829,0.021876,0.114663,0.015882,,1
+models/expand_targetlist/EMS/images-2.png,EMS,0.9855,0.047033,0.102554,0.032288,,1
+models/expand_targetlist/ATB Financial/18.png,ATB Financial,0.9952,0.068431,0.203546,0.02549,,1
+models/expand_targetlist/azul/images.jpeg,azul,0.9742,0.036242,0.066642,0.021797,0.046275,0
+models/expand_targetlist/Caixa Economica Federal/7.png,Caixa Economica Federal,0.9665,0.014032,0.0368,0.008627,0.020131,0
+models/expand_targetlist/The Vanguard Group/6.png,The Vanguard Group,0.9749,0.01122,0.034563,0.010065,0.022092,0
