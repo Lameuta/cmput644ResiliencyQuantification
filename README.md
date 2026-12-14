@@ -1,0 +1,1 @@
+# cmput644-logo-resiliency-quantification
