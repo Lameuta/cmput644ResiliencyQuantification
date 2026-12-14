@@ -41,7 +41,7 @@ Please note that PGD is an optimization attack, so it not might return the exact
 Spearman tests on what we just had, (for convenience, you can use the results from the files mentioned below):
 ```bash
 pixi run python analyse.py min_eps_vit.csv
-pixi run python analyse.py min_eps_resultsv5.csv
+pixi run python analyse.py min_eps_results_v5.csv
 ```
 
 Run to obtain branch decomposition results, (for convenience, you can use the results from the files mentioned below):
@@ -56,10 +56,10 @@ pixi run python freq_analyse.py --out sample freq_results.csv
 
 Run to fine-tune the OCR-Siamese model, (for convenience, you can use the results from the files mentioned below):
 ```bash
-pixi run python robust_finetune.py --out_csv ft_dbp_e18.csv --n_eval 10 --out_model ft_dbp_e18.pt --plot --plot_dir ft_plot_dbp --lam 3.0 --mode dbp --lr 2e-5 --steps 500 --eps_target 18
+pixi run python robust_finetune.py --out_csv sample_ft_dbp_e18.csv --n_eval 10 --out_model ft_dbp_e18.pt --plot --plot_dir ft_plot_dbp --lam 3.0 --mode dbp --lr 2e-5 --steps 500 --eps_target 18
 ```
 
-And if you want to evaluate the fine-tune model only, (for convenience, you can use the results from the files mentioned below):
+And if you want to evaluate the fine-tune model only, (for convenience, you can use the results from the files mentioned below, if you don't want to, simple change out_csv):
 ```bash
 pixi run python robust_finetune.py --out_csv ft_dbp_e18.csv --n_eval 100 --out_model ft_dbp_e18.pt --plot --plot_dir ft_plot_dbp --lam 3.0 --mode dbp --lr 2e-5 --steps 500 --eps_target 18 --eval_only
 ```
